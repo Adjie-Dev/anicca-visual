@@ -317,37 +317,37 @@ export const portfolioCardItems = [
     items: [
       {
         id: 1,
-        imgUrl: "/images/1.jpg",
+        imgUrl: "/images/10.jpg",
         title: "Faces of Resilience",
         date: "October 2025",
       },
       {
         id: 2,
-        imgUrl: "/images/2.jpg",
+        imgUrl: "/images/17.jpg",
         title: "Innocence Unveiled",
         date: "September 2025",
       },
       {
         id: 3,
-        imgUrl: "/images/3.jpg",
+        imgUrl: "/images/23.jpg",
         title: "Elegance in Monochrom",
         date: "September 2025",
       },
       {
         id: 4,
-        imgUrl: "/images/4.jpg",
+        imgUrl: "/images/31.jpg",
         title: "Elegance in Monochrom",
         date: "September 2025",
       },
       {
         id: 5,
-        imgUrl: "/images/5.jpg",
+        imgUrl: "/images/30.jpg",
         title: "Elegance in Monochrom",
         date: "September 2025",
       },
       {
         id: 6,
-        imgUrl: "/images/6.jpg",
+        imgUrl: "/images/14.jpg",
         title: "Elegance in Monochrom",
         date: "September 2025",
       },
