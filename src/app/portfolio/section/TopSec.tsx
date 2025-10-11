@@ -20,7 +20,7 @@ const TopSec = () => {
         {/* banner */}
         <motion.figure variants={fadeIn} className="mb-[30px]">
           <Image
-            src="/images/IMG_0066.JPG"
+            src="/images/contact-page-banner.png"
             alt="portfolio page banner"
             width={1280}
             height={712}
